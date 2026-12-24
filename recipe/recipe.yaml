@@ -1,5 +1,5 @@
 context:
-  version: "0.5.5"
+  version: "0.6.0"
 
 package:
   name: earthlyls
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/glehmann/earthlyls/archive/${{ version }}.tar.gz
-  sha256: 19207937f8c11f0be455a9f46fa6a7bec857a9e7fdec0174f1fd00c153172875
+  sha256: 7aa7e6c2a818c855b85a8c0d6f8b6d6073c2997593cc757c9bb7a75ec1ac1260
 
 build:
-  number: 1
+  number: 0
 
 requirements:
   build:
